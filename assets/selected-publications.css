@@ -1,0 +1,44 @@
+#selected-publications {
+  max-inline-size: 76ch;
+}
+
+#selected-publications .primer {
+  font-weight: bold;
+}
+
+#selected-publications .citation {
+  margin-block: .15em .5em;
+}
+
+#selected-publications header p:last-child {
+  margin-block: .5em;
+}
+
+#selected-publications h4 {
+  margin-block: 1em .25em;
+}
+
+#selected-publications summary {
+  cursor: pointer;
+  padding-block: .25em;
+}
+
+#selected-publications details p {
+  margin: .4em 0 .6em 1.15em;
+}
+
+#selected-publications ul {
+  margin-block: .35em .8em;
+}
+
+#selected-publications footer {
+  margin-top: .9em;
+}
+
+@media (pointer: coarse) {
+  #selected-publications summary {
+    box-sizing: border-box;
+    min-height: 44px;
+    align-content: center;
+  }
+}
