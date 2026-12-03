@@ -13,8 +13,8 @@
       "title": "Editorial Alignment: A Participatory Approach to Engaging Editorial Expertise in LLM-mediated Knowledge Dissemination",
       "year": 2026,
       "domain": "ai",
-      "url": "https://doi.org/3829807.3829884",
-      "citation": "Enni, S. , Erslev, M. S. , Bilstrup, K.-E. K. , & Nielbo, K. L. (2026). Editorial Alignment: A Participatory Approach to Engaging Editorial Expertise in LLM-mediated Knowledge Dissemination . In Proccedings of NordiCHI 2026: Pulse Association for Computing Machinery. https://doi.org/3829807.3829884"
+      "url": "https://doi.org/10.48550/arXiv.2606.20258",
+      "citation": "Enni, S. , Erslev, M. S. , Bilstrup, K.-E. K. , & Nielbo, K. L. (2026). Editorial Alignment: A Participatory Approach to Engaging Editorial Expertise in LLM-mediated Knowledge Dissemination . In Proccedings of NordiCHI 2026: Pulse Association for Computing Machinery. https://doi.org/10.48550/arXiv.2606.20258"
     },
     {
       "id": 3,
@@ -113,6 +113,14 @@
       "citation": "Lyngbaek, L. , Feldkamp, P. , Bizzoni, Y. , Nielbo, K. , & Enevoldsen, K. (2026). Is Sentiment Banana-Shaped? Exploring the Geometry and Portability of Sentiment Concept Vectors . In J. Barnes, V. Barriere, O. De Clercq, R. Klinger, C. Nouri, D. Nozza, & P. Singh (Eds.), WASSA 2026 - 15th Workshop on Computational Approaches to Subjectivity, Sentiment and Social Media Analysis, Proceedings of the Workshop (pp. 146-160). Association for Computational Linguistics. https://doi.org/10.18653/v1/2026.wassa-1.13"
     },
     {
+      "id": 194,
+      "title": "Encoding Imagism? Measuring Literary Imageability, Visuality and Concreteness via Multimodal Word Embeddings",
+      "year": 2026,
+      "domain": "lit",
+      "url": "https://doi.org/10.48694/jcls.4219",
+      "citation": "Bizzoni, Y. , Feldkamp, P. , & Nielbo, K. (2026). Encoding Imagism? Measuring Literary Imageability, Visuality and Concreteness via Multimodal Word Embeddings . Journal of Computational Literary Studies , 5 (1). https://doi.org/10.48694/jcls.4219"
+    },
+    {
       "id": 15,
       "title": "Evaluating Embedding Models on Danish Historical Newspapers: A Corpus and Benchmark Resource",
       "year": 2026,
@@ -127,6 +135,22 @@
       "domain": "ai",
       "url": "https://doi.org/10.48550/arXiv.2603.07159",
       "citation": "Legrand, N. M. S. , Enevoldsen, K. , Kardos, M. , & Nielbo, K. L. (2026). Improving reasoning at inference time via uncertainty minimisation . ArXiv. https://doi.org/10.48550/arXiv.2603.07159"
+    },
+    {
+      "id": 195,
+      "title": "Naturalistic measure of social norms alignment",
+      "year": 2026,
+      "domain": "ai",
+      "url": "https://aclanthology.org/2026.oracle-main.34/",
+      "citation": "Kostiuk, Y. , Enevoldsen, K. , Vahlstrup, P. B. , Kardos, M. , & Nielbo, K. L. (2026). Naturalistic measure of social norms alignment . In The Proceedings of the Workshop on Open Reasoning Across Cultures Languages (ORACLE) (pp. 484–514). Association for Computational Linguistics (ACL). https://aclanthology.org/2026.oracle-main.34/"
+    },
+    {
+      "id": 196,
+      "title": "The coverage illusion: From pre-retrieval routing failure to post-retrieval cascades in a production RAG system",
+      "year": 2026,
+      "domain": "ai",
+      "url": "https://aclanthology.org/2026.groundlm-1.68/",
+      "citation": "Hussain, Z. , & Nielbo, K. L. (2026). The coverage illusion: From pre-retrieval routing failure to post-retrieval cascades in a production RAG system . In Proceedings of the 1st Workshop on Grounding Language Models: Learning Faithfully and Efficiently (GroundLM 2026) (pp. 937). Association for Computational Linguistics (ACL). https://aclanthology.org/2026.groundlm-1.68/"
     },
     {
       "id": 17,
@@ -334,7 +358,7 @@
       "year": 2024,
       "domain": "lit",
       "url": "https://aclanthology.org/2024.latechclfl-1.16.pdf",
-      "citation": "Wu, Y. , Bizzoni, Y. , Moreira, P. F. , & Nielbo, K. L. (2024). Perplexing Canon: A study on GPT-based perplexity for canonical and non-canonical literary works . In Y. Bizzoni, S. Degaetano-Ortlieb, A. Kazantseva, & S. Szpakowicz (Eds.), Proceedings of the 8th Joint SIGHUM Workshop on Computational Linguistics for Cultural Heritage, Social Sciences, Humanities and Literature (LaTeCH-CLfL 2024) (pp. 172–184). Association for Computational Linguistics. https://aclanthology.org/2024.latechclfl-1.16.pdf"
+      "citation": "Wu, Y. , Bizzoni, Y. , Moreira, P. F. , & Nielbo, K. L. (2024). Perplexing Canon: A study on GPT-based perplexity for canonical and non-canonical literary works . In Y. Bizzoni, S. Degaetano-Ortlieb, A. Kazantseva, & S. Szpakowicz (Eds.), Proceedings of the 8th Joint SIGHUM Workshop on Computational Linguistics for Cultural Heritage, Social Sciences, Humanities and Literature (LaTeCH-CLfL 2024) (pp. 172-184). Association for Computational Linguistics. https://aclanthology.org/2024.latechclfl-1.16.pdf"
     },
     {
       "id": 43,
@@ -367,6 +391,14 @@
       "domain": "lit",
       "url": "https://ceur-ws.org/Vol-3834/paper76.pdf",
       "citation": "Lassen, I. M. S. , Feldkamp, P. , Bizzoni, Y. , & Nielbo, K. L. (2024). Literary Canonicity and Algorithmic Fairness: The Effect of Author Gender on Classification Models . CEUR Workshop Proceedings , 3834 , 153-171. Article 76. https://ceur-ws.org/Vol-3834/paper76.pdf"
+    },
+    {
+      "id": 197,
+      "title": "Measuring Literary Quality. Proxies and Perspectives",
+      "year": 2024,
+      "domain": "lit",
+      "url": "https://doi.org/10.48694/jcls.3908",
+      "citation": "Feldkamp, P. , Bizzoni, Y. , Thomsen, M. , & Nielbo, K. (2024). Measuring Literary Quality. Proxies and Perspectives . Journal of Computational Literary Studies , 3 (1). https://doi.org/10.48694/jcls.3908"
     },
     {
       "id": 47,
@@ -719,6 +751,14 @@
       "domain": "media",
       "url": null,
       "citation": "Walter, J. G. , Kim, J. , Mortensen, M. , Kristensen-McLachlan, R. D. , Vahlstrup, P. B. , Nielbo, K. L. , & Bechmann, A. (2022). Facebook Groups as a hybrid sphere: A national study of topics and how they predict segmentation dynamics . Manuscript submitted for publication."
+    },
+    {
+      "id": 198,
+      "title": "Fractality of sentiment arcs for literary quality assessment: The case of Nobel laureates",
+      "year": 2022,
+      "domain": "lit",
+      "url": "https://doi.org/10.18653/v1/2022.nlp4dh-1.5",
+      "citation": "Bizzoni, Y. , Nielbo, K. , & Thomsen, M. R. (2022). Fractality of sentiment arcs for literary quality assessment: The case of Nobel laureates . In Proceedings of the 2nd International Workshop on Natural Language Processing for Digital Humanities Association for Computational Linguistics. https://doi.org/10.18653/v1/2022.nlp4dh-1.5"
     },
     {
       "id": 91,

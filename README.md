@@ -5,7 +5,7 @@ This repository holds the static HTML served by GitHub Pages for Kristoffer Niel
 - **Homepage.** Edit [index.html](index.html) directly to update the biography, current affiliations, projects, selected publications, advising, or contact information. The selected publications are handpicked. The contact email is written out in words.
 - **Publications.** The [publications page](https://knielbo.github.io/publications.html) lists research outputs by year, newest first. A banner shows yearly author–venue networks. The expandable *Research areas over time* map shows one dot per output, grouped by year and primary research area. Select a group to see its titles.
 
-The Aarhus University Pure export dated **4 November 2026** contains 193 outputs spanning 2011–2026, classified into eight research areas.
+The Aarhus University Pure export dated **3 December 2026** contains 198 outputs spanning 2011–2026, classified into eight research areas.
 
 ## Research finder
 
