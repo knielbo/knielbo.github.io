@@ -52,7 +52,16 @@ log_info "Executing publication_bigraphs.py"
 python "$SCRIPT_DIR/publication_bigraphs.py"
 check_success "publication_bigraphs.py"
 
-# Step 3: Insert generated figures into publications.html
+# Step 3: Generate the BibTeX network and both publication trend figures
+log_info "Executing publication_bigraphs_robust.py"
+python "$SCRIPT_DIR/publication_bigraphs_robust.py"
+check_success "publication_bigraphs_robust.py"
+
+log_info "Executing publication_trend.py"
+python "$SCRIPT_DIR/publication_trend.py"
+check_success "publication_trend.py"
+
+# Step 4: Insert generated figures into publications.html
 log_info "Executing publication_insert_fig.py"
 python "$SCRIPT_DIR/publication_insert_fig.py"
 check_success "publication_insert_fig.py"

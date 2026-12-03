@@ -29,24 +29,26 @@ The implementation uses JavaScript and a canvas, with styling scoped to the hidd
 
 ## Update the publications
 
-1. Export the full research output list from Pure as HTML in APA format. Replace [files/pure_research_outputs.html](files/pure_research_outputs.html) with the new export.
+1. Export the same full research output list from Pure as APA HTML and BibTeX. Replace [the HTML file](files/pure_research_outputs.html) and [the BibTeX file](files/pure_research_outputs.bib) with those exports.
 2. Run the update from the repository root using the commands below. The first three commands set up a Python environment for the standard publication scripts. On later runs, activate the same environment and run the last command again.
 
    ```sh
    python3 -m venv .venv
    . .venv/bin/activate
-   python -m pip install beautifulsoup4 matplotlib networkx seaborn
+   python -m pip install -r requirements.txt
    (cd src && MPLBACKEND=Agg bash update_publications.sh)
    ```
 
 3. Review any outputs reported as **Awaiting classification**. In [files/research_areas.json](files/research_areas.json), assign each new output a unique numeric `id` and a `domain` from the file’s list of areas. Copy its `year` and `title` from the export and include its `url` if available. Keep existing IDs when correcting records. If two records share all three matching fields, include each full citation in its `citation` field. Rerun the update after editing assignments.
 
-The [update script](src/update_publications.sh) runs three steps from `src/`. The figure scripts resolve paths relative to that directory.
+The [update script](src/update_publications.sh) runs from `src/`. The figure scripts resolve paths relative to that directory.
 
 | Step | What it produces |
 | --- | --- |
 | [pure_to_web.py](src/pure_to_web.py) | Builds [publications.html](publications.html) from the Pure export, area assignments, and [HTML template](publications_template.html). It embeds both the citations and the data for the dot map, and writes [the research finder index](assets/research-index.json). |
 | [publication_bigraphs.py](src/publication_bigraphs.py) | Draws the yearly author–venue networks from the HTML export and saves the [banner image](figs/yearly_publication_bigraphs.png). |
+| [publication_bigraphs_robust.py](src/publication_bigraphs_robust.py) | Draws the [yearly publication networks](figs/yearly_publication_bigraphs_robust.png) from BibTeX, connecting each output to its listed contributors and any named journal or book. |
+| [publication_trend.py](src/publication_trend.py) | Plots [annual output counts and their fitted trend](figs/publication_trend.png) and the [five-panel trend and coauthorship figure](figs/publication_trends.png) from the HTML export. |
 | [publication_insert_fig.py](src/publication_insert_fig.py) | Inserts the banner above the heading in the generated publications page. |
 
 For layout changes, edit the template and rebuild. For the map’s appearance or interactions, edit its [CSS](assets/research-areas.css) or [JavaScript](assets/research-areas.js).
@@ -55,11 +57,4 @@ For layout changes, edit the template and rebuild. For the map’s appearance or
 
 From the repository root, run `python3 -m http.server 8000 --bind 127.0.0.1` and open the [local homepage](http://127.0.0.1:8000/) or [local publications page](http://127.0.0.1:8000/publications.html). After a publication update, check the newest citations, open the dot map, and select a group to verify its titles. Open the research finder on both pages and check a search and copied citation.
 
-GitHub Pages serves the repository root on `main`. Commit the changed source files together with the regenerated `publications.html`, research finder index, and banner when they change, then push to `main` to publish.
-
-## Optional figures
-
-Two standalone scripts produce additional figures. Run them from `src/` if needed.
-
-- [publication_bigraphs_robust.py](src/publication_bigraphs_robust.py) uses the [BibTeX export](files/pure_research_outputs.bib) and `bibtexparser` 1.x to generate [an alternative network figure](figs/yearly_publication_bigraphs_robust.png).
-- [publication_trend.py](src/publication_trend.py) uses the HTML export to generate [publication trend and coauthorship plots](figs/publication_trends.png). It also imports `scikit-learn` and `python-louvain` (as `community`).
+GitHub Pages serves the repository root on `main`. Commit the changed source files together with the regenerated `publications.html`, research finder index, and figures when they change, then push to `main` to publish.

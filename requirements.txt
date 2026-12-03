@@ -4,4 +4,6 @@ matplotlib
 pandas
 seaborn
 numpy
-louvain
+python-louvain
+scikit-learn
+bibtexparser>=1.4,<2
