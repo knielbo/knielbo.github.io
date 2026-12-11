@@ -1,0 +1,7 @@
+:root {
+  --link-color: #536840;
+}
+
+a:any-link {
+  color: var(--link-color);
+}

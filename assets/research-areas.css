@@ -15,7 +15,7 @@
 }
 
 #research-areas > summary > span {
-  color: #0000ee;
+  color: var(--link-color);
   text-decoration: underline;
 }
 
