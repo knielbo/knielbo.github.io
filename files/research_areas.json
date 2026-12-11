@@ -207,6 +207,9 @@
     {"id": 195, "title": "Naturalistic measure of social norms alignment", "year": 2026, "domain": "ai", "url": "https://aclanthology.org/2026.oracle-main.34/"},
     {"id": 196, "title": "The coverage illusion: From pre-retrieval routing failure to post-retrieval cascades in a production RAG system", "year": 2026, "domain": "ai", "url": "https://aclanthology.org/2026.groundlm-1.68/"},
     {"id": 197, "title": "Measuring Literary Quality. Proxies and Perspectives", "year": 2024, "domain": "lit", "url": "https://doi.org/10.48694/jcls.3908"},
-    {"id": 198, "title": "Fractality of sentiment arcs for literary quality assessment: The case of Nobel laureates", "year": 2022, "domain": "lit", "url": "https://doi.org/10.18653/v1/2022.nlp4dh-1.5"}
+    {"id": 198, "title": "Fractality of sentiment arcs for literary quality assessment: The case of Nobel laureates", "year": 2022, "domain": "lit", "url": "https://doi.org/10.18653/v1/2022.nlp4dh-1.5"},
+    {"id": 199, "title": "Genre-Specific Language Change in Danish Newspapers, 1666–1849", "year": 2027, "domain": "lit", "url": "https://doi.org/10.63744/Kpj5vG9IDQ40"},
+    {"id": 200, "title": "Under the Canopy: A Methodological Comparison for Computational Motif Analysis in Nineteenth-Century Painting", "year": 2027, "domain": "art", "url": "https://doi.org/10.63744/mEk4F2qUDzt9"},
+    {"id": 201, "title": "Language in Expansion: Genre and Diachronic Variation in Danish Newspapers", "year": 2026, "domain": "lit", "url": "https://zenodo.org/records/22078032"}
   ]
 }

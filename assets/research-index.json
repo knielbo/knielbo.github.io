@@ -1,6 +1,22 @@
 {
   "rows": [
     {
+      "id": 199,
+      "title": "Genre-Specific Language Change in Danish Newspapers, 1666–1849",
+      "year": 2027,
+      "domain": "lit",
+      "url": "https://doi.org/10.63744/Kpj5vG9IDQ40",
+      "citation": "Feldkamp, P. , Eriksen, R. , Bizzoni, Y. , Morgenstjerne, K. , & Nielbo, K. (2027). Genre-Specific Language Change in Danish Newspapers, 1666–1849 . In E. Gius, G. Colavizza, & K. Beelen (Eds.), Computational Humanities Research 2027 (pp. 1614-1650). Anthology of Computers and the Humanities. https://doi.org/10.63744/Kpj5vG9IDQ40"
+    },
+    {
+      "id": 200,
+      "title": "Under the Canopy: A Methodological Comparison for Computational Motif Analysis in Nineteenth-Century Painting",
+      "year": 2027,
+      "domain": "art",
+      "url": "https://doi.org/10.63744/mEk4F2qUDzt9",
+      "citation": "Eriksen, R. S. , Kipke, M. , Baunvig, K. L. , & Nielbo, K. L. (2027). Under the Canopy: A Methodological Comparison for Computational Motif Analysis in Nineteenth-Century Painting . In E. Gius, G. Colavizza, & K. Beelen (Eds.), Anthology of Computers and the Humanities (Vol. 7, pp. 599-622) Advance online publication. https://doi.org/10.63744/mEk4F2qUDzt9"
+    },
+    {
       "id": 1,
       "title": "A Benchmark Dilemma: Between Representativeness and Domain-Specificity in Visual Arts Domains",
       "year": 2026,
@@ -23,6 +39,14 @@
       "domain": "art",
       "url": "https://doi.org/10.5281/zenodo.22078032",
       "citation": "Eriksen, R. S. , Kipke, M. , Baunvig, K. L. , & Nielbo, K. L. (2026). „There is a land we love with shady beech-trees aspread”: Naturalizing the Nation in 19th Century Northern Europe . In Linking Europe: Digital Humanities without Borders (pp. 552-560) https://doi.org/10.5281/zenodo.22078032"
+    },
+    {
+      "id": 201,
+      "title": "Language in Expansion: Genre and Diachronic Variation in Danish Newspapers",
+      "year": 2026,
+      "domain": "lit",
+      "url": "https://zenodo.org/records/22078032",
+      "citation": "Feldkamp, P. , Nielbo, K. L. , & Bizzoni, Y. (2026). Language in Expansion: Genre and Diachronic Variation in Danish Newspapers . 690. https://zenodo.org/records/22078032"
     },
     {
       "id": 4,
@@ -126,7 +150,7 @@
       "year": 2026,
       "domain": "ai",
       "url": "https://doi.org/10.63317/2hzf85aou6dw",
-      "citation": "Lassche, A. , Feldkamp, P. , Bizzoni, Y. , Baunvig, K. L. , Nielbo, K. L. , & Heinsen, J. (2026). Evaluating Embedding Models on Danish Historical Newspapers: A Corpus and Benchmark Resource . In Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026) (pp. 3577-3589). European Language Resources Association (ELRA). https://doi.org/10.63317/2hzf85aou6dw"
+      "citation": "Lassche, A. , Feldkamp, P. , Bizzoni, Y. , Baunvig, K. L. , Nielbo, K. L. , & Heinsen, J. (2026). Evaluating Embedding Models on Danish Historical Newspapers: A Corpus and Benchmark Resource . In S. Piperidis, N. Bel, H. van den Heuvel, N. Ide, N. Ide, S. Krek, & A. Toral (Eds.), Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026) (pp. 3577-3589). European Language Resources Association (ELRA). https://doi.org/10.63317/2hzf85aou6dw"
     },
     {
       "id": 16,
@@ -142,7 +166,7 @@
       "year": 2026,
       "domain": "ai",
       "url": "https://aclanthology.org/2026.oracle-main.34/",
-      "citation": "Kostiuk, Y. , Enevoldsen, K. , Vahlstrup, P. B. , Kardos, M. , & Nielbo, K. L. (2026). Naturalistic measure of social norms alignment . In The Proceedings of the Workshop on Open Reasoning Across Cultures Languages (ORACLE) (pp. 484–514). Association for Computational Linguistics (ACL). https://aclanthology.org/2026.oracle-main.34/"
+      "citation": "Kostiuk, Y. , Enevoldsen, K. , Vahlstrup, P. B. , Kardos, M. , & Nielbo, K. L. (2026). Naturalistic measure of social norms alignment . In ORACLE2026: Workshop on Open Reasoning Across Cultures & Languages: Proceedings of the Workshop (pp. 484–514). Association for Computational Linguistics (ACL). https://aclanthology.org/2026.oracle-main.34/"
     },
     {
       "id": 196,
@@ -150,7 +174,7 @@
       "year": 2026,
       "domain": "ai",
       "url": "https://aclanthology.org/2026.groundlm-1.68/",
-      "citation": "Hussain, Z. , & Nielbo, K. L. (2026). The coverage illusion: From pre-retrieval routing failure to post-retrieval cascades in a production RAG system . In Proceedings of the 1st Workshop on Grounding Language Models: Learning Faithfully and Efficiently (GroundLM 2026) (pp. 937). Association for Computational Linguistics (ACL). https://aclanthology.org/2026.groundlm-1.68/"
+      "citation": "Hussain, Z. , & Nielbo, K. L. (2026). The coverage illusion: From pre-retrieval routing failure to post-retrieval cascades in a production RAG system . In Proceedings of the 1st Workshop on Grounding Language Models: Learning Faithfully and Efficiently (GroundLM 2026) (pp. 937-953). Association for Computational Linguistics (ACL). https://aclanthology.org/2026.groundlm-1.68/"
     },
     {
       "id": 17,
